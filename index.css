@@ -1,0 +1,94 @@
+/* Definir o estilo básico do corpo da página */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+/* Container principal do jogo */
+#game-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+}
+
+/* Título do jogo */
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Estilo do campo de entrada */
+#input {
+    width: 80%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Estilo dos botões */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 10px 5px;
+}
+
+/* Botão de tentativa */
+#btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Botão de novo jogo */
+#novo-btn {
+    background-color: #FF5722;
+    color: white;
+}
+
+/* Estilo para a área de saída/feedback */
+#output {
+    font-size: 18px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Estilo para o contador de tentativas */
+#chances {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Cores de feedback para acertos e erros */
+#output.success {
+    color: #00ff88;
+}
+
+#output.error {
+    color: #ff4444;
+}
+
+#output.warning {
+    color: #ff9800;
+}
